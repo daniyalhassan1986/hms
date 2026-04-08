@@ -1,0 +1,8 @@
+.env
+*.env
+/vendor/
+/node_modules/
+/config/secret-keys.php
+
+.claude/
+.mcp.json
